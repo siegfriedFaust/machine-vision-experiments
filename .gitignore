@@ -1,0 +1,50 @@
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ==================== 运行输出（可由代码重新生成） ====================
+**/results/
+
+# 实验二测试用合成图（由 test/make_test_road.py 生成）
+exp2_lane_detection/test/*.png
+
+# 实验四根目录下与 input/ 重复的原始照片副本
+/exp4_shared_bike/*.jpeg
+/exp4_shared_bike/*.jpg
+/exp4_shared_bike/*.png
+
+# ==================== 模型权重 / 数据集缓存 ====================
+**/models/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+exp3_student_id/data/
+data/
+.cache/
+torch_cache/
+
+# ==================== 临时文件 / 中间产物 ====================
+tmp_*
+/qq_pic_merged_*
+*.npy
+*.npz
+*.log
+*.tmp
+
+# ==================== 报告生成工具与预览（非实验源码） ====================
+report_build/
+report_preview/
+
+# ==================== 其他 ====================
+.claude/
+/*.pptx
+**/放照片到这里.txt
+.DS_Store
+Thumbs.db
