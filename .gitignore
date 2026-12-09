@@ -45,6 +45,8 @@ report_preview/
 # ==================== 其他 ====================
 .claude/
 /*.pptx
+/*.docx
+/*.pdf
 **/放照片到这里.txt
 .DS_Store
 Thumbs.db
